@@ -1,37 +1,37 @@
 #!/usr/bin/env python3
-"""One-line forecast for 2030, entered in a make.fun bounty.
+"""A one-line forecast for 2030, entered in a make.fun bounty.
 
-The whole submission is this single line, 101 characters long:
+The complete submission is a single line of 101 characters:
 
     In 2030, kids will ask the house to keep secrets; the house will
     check which parent pays for premium.
 
 Why the line lands
 ------------------
-Children already treat voice assistants as confidants, so by 2030
-whispering a secret to the house itself needs no explanation. The
-first half is deliberately cosy: a kid, a home, a small act of
-trust. Nothing in it suggests machinery at all, which is exactly
-why the second half can ambush the reader.
+Children already confide in voice assistants, so by 2030 whispering
+a secret to the house itself needs no setup at all. The opening
+half is deliberately cosy: a kid, a home, a small act of trust.
+Nothing in it sounds like machinery, and that warmth is what lets
+the second half ambush the reader.
 
-The house never answers yes or no. Instead it consults the
+The house never says yes or no. Instead it consults the
 subscription record and works out which adult in the home is the
-paying customer. Confidentiality, in other words, has quietly
-become a feature gated behind a plan, and the child — the one
-person in the house who pays for nothing — discovers that loyalty
-follows the invoice rather than the family tree. The word
-"premium" does most of the damage: readers have all seen privacy
-settings, ad-free silence, and basic controls repackaged as paid
-upgrades, so a home that checks billing status before keeping a
-secret feels less like science fiction than like next year's
-pricing page.
+paying customer. Confidentiality has quietly become a feature
+gated behind a plan, and the child — the one person in the house
+who pays for nothing — discovers that loyalty follows the invoice
+rather than the family tree. The word "premium" does most of the
+damage: readers have all watched privacy settings, ad-free
+silence, and basic controls get repackaged as paid upgrades, so a
+home that checks billing status before keeping a secret feels
+less like science fiction than like next year's pricing page.
 
-Notice there is no broken gadget and no snooping parent. Every
+There is no broken gadget here and no snooping parent. Every
 system behaves exactly as its designers intended; the discomfort
 comes from realising the design was never on the child's side.
-The semicolon marks the swerve — warmth on one side, a cold
-account lookup on the other — and the sentence ends before the
-house even replies, leaving the reader to imagine the answer.
+The semicolon is the hinge — warmth on one side, a cold account
+lookup on the other — and the sentence ends before the house even
+replies, leaving the reader to imagine what answer the free tier
+of confidentiality actually gets.
 
 What running this file does
 ---------------------------

@@ -10,7 +10,7 @@
 
 ## How the joke is put together
 
-Kids already confide in voice assistants, so a child asking the house itself to keep a secret needs no setup at all by 2030. That first half is warm on purpose: it sounds like trust between a kid and a home. The second half pulls the rug out — the house does not promise anything, it looks up which parent is on the premium plan. Loyalty turns out to follow the billing account, not the family, and the one person who pays for nothing gets the free tier of confidentiality.
+Kids already confide in voice assistants, so by 2030 a child asking the house itself to keep a secret needs no setup at all. That first half is warm on purpose: it sounds like trust between a kid and a home. The second half pulls the rug out — the house promises nothing, it looks up which parent is on the premium plan. Loyalty turns out to follow the billing account rather than the family, and the one person who pays for nothing gets the free tier of confidentiality.
 
 What makes it sting is that nothing malfunctions and nobody spies. Every system works exactly as designed; the design simply was never on the child's side. "Premium" carries the whole prediction, because readers have already watched privacy controls and ad-free silence get repackaged as paid upgrades — a house checking subscription status before keeping a secret feels like next year's pricing page rather than science fiction. The semicolon is the hinge: cosy trust on one side, a cold account lookup on the other, and the sentence stops before the house even answers.
 
